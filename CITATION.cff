@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "learning-dynamics-universality"
+authors:
+  - family-names: Li
+    given-names: Chan
+  - family-names: Goldenfeld
+    given-names: Nigel
+license: MIT
+repository-code: "https://github.com/Chan-Li/learning-dynamics-universality"
+preferred-citation:
+  type: unpublished
+  title: "Universality and Equivalence Classes in Machine Learning Dynamics"
+  authors:
+    - family-names: Li
+      given-names: Chan
+    - family-names: Goldenfeld
+      given-names: Nigel
+  year: 2026
